@@ -63,3 +63,5 @@ require (
 	k8s.io/kube-openapi v0.0.0-20250710124328-f3f2b991d03b // indirect
 	sigs.k8s.io/kustomize/kyaml v0.21.0 // indirect
 )
+
+replace golang.org/x/crypto v0.45.0 => patch.socket.dev/gopatch/d7bbbb40-1cde-49ad-87ea-d839fcc1dc8e v0.45.0-socketpatch.1
